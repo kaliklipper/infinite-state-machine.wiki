@@ -1,7 +1,7 @@
 # Development
 You are welcome to develop your own action packs for the state machine or to become a contributor to the main project itself and have them hosted here. Your action packs can of course be either private or public and open source. However, if private, you will need to host them yourself.
 
-This section of the Wiki walks you through the process of creating your own action pack and uses the exiting [ism_comms.file](https://github.com/kaliklipper/infinite-state-machine-comms/tree/main/ism_comms/file) package as an example.
+This section of the Wiki walks you through the process of creating your own action pack and uses the existing [ism_comms.file](https://github.com/kaliklipper/infinite-state-machine-comms/tree/main/ism_comms/file) package as an example.
 
 ## Prerequisites
 
