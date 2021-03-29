@@ -33,4 +33,4 @@ Packs within the comms project will include:
 
 * Modular imports
 * Data Access Layer supports multiple RDBMS for the control database, (at present SQLITE3 and MySql)
-* Simple structure to the action packs facilitates rapid development of new functionality.
+* Simple structure of the action packs facilitates rapid development of new functionality. See the Development section of the Wiki for examples.
