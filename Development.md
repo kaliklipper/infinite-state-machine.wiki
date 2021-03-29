@@ -11,5 +11,5 @@ You will need:
 * Git or similar SCM if hosting your own project privately.
 
 # Structure
-The Infinite State Machine (ISM) expects to be passed the name of a locally installed package when importing your action pack. It uses introspection to discover the files you will create within and import them. See the [Actions](https://github.com/kaliklipper/infinite-state-machine/wiki/How-Actions-Work) and [Control Database](https://github.com/kaliklipper/infinite-state-machine/wiki/Control-Database) sections of the Wiki for an example.
+The Infinite State Machine (ISM) expects to be passed the name of a locally installed package when importing your action pack. It uses introspection to discover the files you will create within and then imports them. See the [Actions](https://github.com/kaliklipper/infinite-state-machine/wiki/How-Actions-Work) and [Control Database](https://github.com/kaliklipper/infinite-state-machine/wiki/Control-Database) sections of the Wiki for an example.
 
