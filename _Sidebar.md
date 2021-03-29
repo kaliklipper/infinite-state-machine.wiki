@@ -1,7 +1,7 @@
 ## ISM Wiki
 [ISM Home]
 * [Contributing]
-* [How It Works]
+* How It Works
   * [Actions]
 * [Development]
 
