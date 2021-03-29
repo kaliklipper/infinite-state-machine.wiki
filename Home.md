@@ -18,8 +18,19 @@ A finite state machine has a finite number of states, those required by the appl
 
 Hopefully that number will keep on growing over time if the project garners the attention of the open source community.
 
-At the time of writing, only one action pack exists - 
+At the time of writing, only one action pack exists in the project - [ISM Comms](https://github.com/kaliklipper/infinite-state-machine-comms)
 
- ## Features
+The ISM Comms project will contain a number of action packs that express the functionality required to give the InfiniteState Machine communication capabilities, either across distributed networks of servers or via more conventional API's etc. At the time of writing, the only action pack in the project is [ism_comms.file](https://github.com/kaliklipper/infinite-state-machine-comms/tree/main/ism_comms/file). This pack implements a file base messaging system using JSON message files via inbound and outbound directories. 
 
-* 
+Packs within the comms project will include:
+
+* File IO
+* API IO
+* ZeroMQ IO
+* SSH (In conjunction with File IO allows for secure message files)
+
+## ISM Features
+
+* Modular imports
+* Data Access Layer supports multiple RDBMS for the control database, (at present SQLITE3 and MySql)
+* Simple structure to the action packs facilitates rapid development of new functionality.
