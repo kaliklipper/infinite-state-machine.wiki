@@ -20,7 +20,6 @@ All actions have an execute() method that is called by the state machine. Within
 ```
 to confirm that it is activated. If not, the method just returns and the next action's execute method is called.
 
-### The class
 ```python
 """Create the messaging directories before running the messaging actions"""
 
@@ -55,9 +54,9 @@ class ActionBeforeIoFile(BaseAction):
                     'outbound': self.properties['comms']['file']['outbound'],
                     'archive': self.properties['comms']['file']['archive']
                 }
-            except KeyError as e:
-                self.logger.error(f'Failed to read directory entries from properties. KeyError ({e})')
-                raise
+            except KeyError as err:
+                self.logger.error(f'Failed to read directory entries from properties. KeyError ({err})')
+                raise KeyError(err)
 
             # Are they relative or absolute?
             path_type = 'Abs'
@@ -98,6 +97,7 @@ class ActionBeforeIoFile(BaseAction):
             stuck in the STARTING phase.
             """
             self.deactivate()
+
 ```
 ## action_io_file_inbound
 Another action in the pack checks for inbound messages and if found, reads them into the database "messages" table.
@@ -144,9 +144,9 @@ class ActionIoFileInbound(BaseAction):
                 archive = self.properties['comms']['file']['archive']
                 smp = self.properties['comms']['file']['semaphore_extension']
                 msg = self.properties['comms']['file']['message_extension']
-            except KeyError as e:
-                self.logger.error(f'Failed to read [comms][file] entries from properties. KeyError ({e})')
-                raise
+            except KeyError as err:
+                self.logger.error(f'Failed to read [comms][file] entries from properties. KeyError ({err})')
+                raise KeyError(err)
 
             # Are there any inbound files?
             for file in os.listdir(inbound):
@@ -181,8 +181,8 @@ class ActionIoFileInbound(BaseAction):
                     destination_path = f'{archive}{os.path.sep}{file_name}'
                     os.rename(msg_file, f'{destination_path}{msg}')
                     os.rename(smp_file, f'{destination_path}{smp}')
-
 ```
+
 ## action_io_file_outbound
 This action checks the messages table for outbound messages and if found, creates a message file in the outbound directory and sets the message in the table as 'processed'.
 
@@ -227,9 +227,9 @@ class ActionIoFileOutbound(BaseAction):
                 outbound = str(self.properties['comms']['file']['outbound'])
                 smp = self.properties['comms']['file']['semaphore_extension']
                 msg = self.properties['comms']['file']['message_extension']
-            except KeyError as e:
-                self.logger.error(f'Failed to read [comms][file] entries from properties. KeyError ({e})')
-                raise
+            except KeyError as err:
+                self.logger.error(f'Failed to read [comms][file] entries from properties. KeyError ({err})')
+                raise KeyError(err)
 
             # Query the messages table for outbound messages that aren't 'processed'
             sql = self.dao.prepare_parameterised_statement(
