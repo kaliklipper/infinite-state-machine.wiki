@@ -1,20 +1,15 @@
 # Development
-You are welcome to develop your own action packs for the state machine or to become a contributor to the main project itself.
-## Contributing - Help Wanted
-The possible applications for the ISM, given its ease of customisation, really are infinite. Hopefully third party contributors will create open source action packs that take off in directions we have not foreseen.
+You are welcome to develop your own action packs for the state machine or to become a contributor to the main project itself and have them hosted here. Your action packs can of course be either private or public and open source. However, if private, you will need to host them yourself.
 
-The direction that the current project is going is to implement sufficient action packs to allow the creation of a distributed automation framework – Master Slave State Machines – that are capable of running any application in any language. Either in a sequenced or scheduled manner.
+This section of the Wiki walks you through the process of creating your own action pack and uses the exiting [ism_comms.file](https://github.com/kaliklipper/infinite-state-machine-comms/tree/main/ism_comms/file) package as an example.
 
-As such, we are looking for contributors in these areas:
+## Prerequisites
 
-* Web Based UI.
-* IOT applications.
-* HTTPS API's.
-* Documentation.
-* Security
-  * Authentication.
-  * Authorisation.
-* Testing
-  * Unit testing.
-  * Vulnerability Scanning.
-  * Web Automation. e.g. Selenium or Gatling.
+You will need:
+* Either or both of SQLITE3 and MySql installed on your development machine.
+* A python development environment.
+* Git or similar SCM if hosting your own project privately.
+
+# Structure
+The Infinite State Machine (ISM) expects to be passed the name of a locally installed package when importing your action pack. It uses introspection to discover the files you will create within and import them.
+
