@@ -18,4 +18,8 @@ A finite state machine has a finite number of states, those required by the appl
 
 Hopefully that number will keep on growing over time if the project garners the attention of the open source community.
 
- 
+At the time of writing, only one action pack exists - 
+
+ ## Features
+
+* 
