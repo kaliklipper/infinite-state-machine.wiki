@@ -1,6 +1,6 @@
 ## ISM Wiki
 [ISM Home]
-*[Vision]
+* [Vision]
 * [Contributing]
 * How It Works
   * [Actions]
