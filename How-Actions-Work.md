@@ -40,7 +40,6 @@ class ActionBeforeIoFile(BaseAction):
     If:
         1) The paths are absolute, then they are created as defined.
         2) The paths are relative, then they are created under the run root.
-        TODO Add unit tests for 2)
     """
 
     def execute(self):
