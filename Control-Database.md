@@ -65,7 +65,7 @@ More readably:
 
 When the action pack is imported, the ISM uses introspection to find this file and create any tables required by the action pack. 
 
-This file is optional as an action pack might be so simple that it doesn't require any control tables at all.
+This file is optional as an action pack might be so simple that it doesn't require any tables at all.
 
 ## data.json
 This file contains any inserts of standing data required by the action pack. At a minimum, it contains an insert statement for each action in the pack.
