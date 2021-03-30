@@ -97,3 +97,5 @@ Note that the entries define if the action is active, (final field set to 1 inst
 
 * ActionBeforeIoFile - Runs when the ISM is in the STARTING phase and then deactivates itself.
 * ActionIoFileInbound / ActionIoFileOutbound - Both run constantly during the RUNNING phase.
+
+Another common scenario is to set your action to inactive and only have it activated by another action in the pack.
