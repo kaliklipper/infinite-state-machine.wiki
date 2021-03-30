@@ -44,11 +44,11 @@ Here is the file from the ism_comms.file pack:
 }
 ```
 
-This file creates a table called "messages" and is used by the actions that load inbound message files in the database and create outbound message files. 
+This file creates a table called "messages" and is used by the actions that load inbound message files in the database and create outbound message files. Notice that it is a json file that contains the SQL statements required to create the table either for a SQLITE3 database or a MySql database.
 
 More readably:
 ```sql
-    CREATE TABLE messages (
+  CREATE TABLE messages (
     message_id INTEGER NOT NULL PRIMARY KEY, -- Record ID in recipient messages table
     recipient TEXT, --Used for outbound messages
     sender TEXT NOT NULL, -- Return address of sender
@@ -62,8 +62,6 @@ More readably:
   );
 );
 ```
-
-Notice that it is a json file that contains the SQL statements required to create the table either for a SQLITE3 database or a MySql database.
 
 When the action pack is imported, the ISM uses introspection to find this file and create any tables required by the action pack. 
 
