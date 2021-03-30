@@ -95,7 +95,5 @@ This JSON file uses the same technique of defining statements for MySql and for 
 
 Note that the entries define if the action is active, (final field set to 1 instead of 0) and that they also define the execution phase that the action will run in. This is something you will need to consider when defining your own action pack.
 
-#### - ActionBeforeIoFile
-Runs when the ISM is in the STARTING phase and then deactivates itself.
-#### - ActionIoFileInbound / ActionIoFileOutbound
-Both run constantly during the RUNNING phase.
+* ActionBeforeIoFile - Runs when the ISM is in the STARTING phase and then deactivates itself.
+* ActionIoFileInbound / ActionIoFileOutbound - Both run constantly during the RUNNING phase.
