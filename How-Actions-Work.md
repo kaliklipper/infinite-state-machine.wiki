@@ -224,8 +224,8 @@ class ActionIoFileOutbound(BaseAction):
             #  Get the directory paths from the properties
             try:
                 outbound = str(self.properties['comms']['file']['outbound'])
-                smp = self.properties['comms']['file']['semaphore_extension']
-                msg = self.properties['comms']['file']['message_extension']
+                smp = self.properties['comms']['file'].get('semaphore_extension', 'smp')
+                msg = self.properties['comms']['file'].get('message_extension', 'msg')
             except KeyError as err:
                 self.logger.error(f'Failed to read [comms][file] entries from properties. KeyError ({err})')
                 raise KeyError(err)
