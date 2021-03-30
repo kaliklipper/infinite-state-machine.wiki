@@ -6,7 +6,7 @@ Infinite State Machine (ISM) "Actions" interact with the underlying control data
 Everything within the execute method is only run if this condition is true. The active() method is defined in the BaseAction class and it queries the control database 'actions' table to see if this action is flagged as active and set to run in the current run phase.
 
 ```sql
-  CREATE TABLE actions (
+CREATE TABLE actions (
   id INTEGER NOT NULL PRIMARY KEY,
   action TEXT, -- The textual name. e.g. ActionConfirmReadyToRun
   execution_phase TEXT NOT NULL DEFAULT 'STARTING', -- The execution phase this action is valid in
