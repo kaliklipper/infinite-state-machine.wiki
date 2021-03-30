@@ -10,7 +10,7 @@ CREATE TABLE actions (
   id INTEGER NOT NULL PRIMARY KEY,
   action TEXT, -- The textual name. e.g. ActionConfirmReadyToRun
   execution_phase TEXT NOT NULL DEFAULT 'STARTING', -- The execution phase this action is valid in
-  payload TEXT, -- Any payload required for action
+  payload TEXT, -- Any JSON payload required for action
   active BOOLEAN NOT NULL DEFAULT '0' -- Is this action active or not?
 );
 ```
