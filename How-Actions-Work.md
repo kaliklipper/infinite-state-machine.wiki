@@ -12,7 +12,7 @@ For example, the action pack that implements JSON message file IO contains these
 ## action_before_io_file
 This action creates the inbound and outbound directories for the message files as well as a security token for optional use by the actions.
 
-Because this action has a name that begins "action_before_", this action will be run as the ISM starts up and all so named actions must complete before the ISM switches from STARTING to RUNNING phase. See [action_confirm_ready_to_run](https://github.com/kaliklipper/infinite-state-machine/blob/main/ism/core/action_confirm_ready_to_run.py) from the ISM core action pack for details on how this is implemented.
+Because this action has a name that begins "action_before_", this action will be run as the ISM starts up and all so-named actions must complete before the ISM switches from STARTING to RUNNING phase. See [action_confirm_ready_to_run](https://github.com/kaliklipper/infinite-state-machine/blob/main/ism/core/action_confirm_ready_to_run.py) from the ISM core action pack for details on how this is implemented.
 
 All actions have an execute() method that is called by the state machine. Within that method a call is made to 
 ```python
