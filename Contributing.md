@@ -22,3 +22,5 @@ As such, we are currently looking for contributors in these areas:
   * Unit testing.
   * Vulnerability Scanning.
   * Web Automation. e.g. Selenium or Gatling.
+
+If you would like to contribute to this project then please drop an email to - infinite.state.machine.info <at> gmail.com – we would love to hear from you.
